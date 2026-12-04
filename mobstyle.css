@@ -448,6 +448,10 @@ body.subpage {
     background-image: url("cervinia-small-32.jpg");
 }
 
+.livigno {
+    background-image: url("livigno-small-32.jpg");
+}
+
 .thisyear  {
     background-image: url("mountain1.jpg");
     background-size: cover;
